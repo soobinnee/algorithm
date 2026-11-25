@@ -28,7 +28,7 @@ solutions/
 | 날짜 | 수빈 | 승혁 | 가람 |
 | --- | --- | --- | --- |
 | 2026-11-24 | [백준 2720번](solutions/2026-11-24/soobin.py) |  |  |
-| 2026-11-25 | [백준 2903번](solutions/2026-11-25/soobin.py) |  | [백준 10171번](solutions/2026-11-25/gaerumi_cat.py) | | [백준 2753번](solutions/2026-11-25/seunghyeok.py) |
+| 2026-11-25 | [백준 2903번](solutions/2026-11-25/soobin.py) | [백준 2753번](solutions/2026-11-25/seunghyeok.py)  | [백준 10171번](solutions/2026-11-25/gaerumi_cat.py) |
 
 ## 풀이 메모
 
