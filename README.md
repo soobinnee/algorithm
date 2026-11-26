@@ -29,7 +29,7 @@ solutions/
 | --- | --- | --- | --- |
 | 2026-11-24 | [백준 2720번](solutions/2026-11-24/soobin.py) |  |  |
 | 2026-11-25 | [백준 2903번](solutions/2026-11-25/soobin.py) | [백준 2753번](solutions/2026-11-25/seunghyeok.py)  | [백준 10171번](solutions/2026-11-25/gaerumi_cat.py) |
-| 2026-11-26 | [백준 2501번](solutions/2026-11-26/soobin.py) [백준 9506번](solutions/2026-11-26/soobin2.py) | [백준 2884번](solutions/2026-11-26/seunghyeok.py) |  |
+| 2026-11-26 | [백준 2501번](solutions/2026-11-26/soobin.py) [백준 9506번](solutions/2026-11-26/soobin2.py) | [백준 2884번](solutions/2026-11-26/seunghyeok.py) | [swea 859번](solutions/2026-11-26/gaerumi.py) |
 
 ## 풀이 메모
 
