@@ -32,7 +32,7 @@ solutions/
 | 2026-11-26 | [백준 2501번](solutions/2026-11-26/soobin.py) [백준 9506번](solutions/2026-11-26/soobin2.py) | [백준 2884번](solutions/2026-11-26/seunghyeok.py) | [swea 1859번](solutions/2026-11-26/gaerumi.py) |
 | 2026-11-27 | [백준 2798번](solutions/2026-11-27/soobin.py) [백준 2231번](solutions/2026-11-27/soobin2.py) [백준 19532번](solutions/2026-11-27/soobin3.py) |[백준 14681번](solutions/2026-11-27/seunghyeok.py) |  |
 | 2026-11-28 |  |  | [swea 1959번](solutions/2026-11-28/gaerumi.py) [swea 5356번](solutions/2026-11-28/gaerumi2.py)|
-| 2026-11-30 | [백준 1018번](solutions/2026-11-30/soobin.py) | [백준 2525번](solutions/2026-11-30/seunghyeok.py) |  |
+| 2026-11-30 | [백준 1018번](solutions/2026-11-30/soobin.py) | [백준 2525번](solutions/2026-11-30/seunghyeok.py) | [swea 1946번](solutions/2026-11-30/gaerumi2.py) |
 
 ## 풀이 메모
 
