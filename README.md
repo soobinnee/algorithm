@@ -34,6 +34,7 @@ solutions/
 | 2026-11-28 |  |  | [swea 1959번](solutions/2026-11-28/gaerumi.py) [swea 5356번](solutions/2026-11-28/gaerumi2.py)|
 | 2026-11-30 | [백준 1018번](solutions/2026-11-30/soobin.py) | [백준 2525번](solutions/2026-11-30/seunghyeok.py) | [swea 1946번](solutions/2026-11-30/gaerumi2.py) |
 | 2026-12-01 | [swea 5356번](solutions/2026-12-01/soobin.py) [백준 1436번](solutions/2026-12-01/soobin2.py) [백준 11047번](solutions/2026-12-01/soobin3.py) | [백준 2480번](solutions/2026-12-01/seunghyeok.py) [백준 25304번](solutions/2026-12-01/seunghyeok2.py) | [swea 1206번](solutions/2026-12-01/gaerumi.py) |
+| 2026-12-02 |  |  | [swea 4615번](solutions/2026-12-02/gaerumi.py) |
 
 ## 풀이 메모
 
