@@ -48,7 +48,7 @@ solutions/
 | 2026-12-15 | [swea 1940번](solutions/2026-12-15/soobin.py) |  |  |
 | 2026-12-16 | [swea 1961번](solutions/2026-12-16/soobin.py) |[swea 1961번](solutions/2026-12-16/seunghyeok.py)  | [swea 1961번](solutions/2026-12-16/gaerumi.py) |
 | 2026-12-17 | [백준 14501번](solutions/2026-12-17/soobin.py) |  |  |
-
+| 2026-12-18 | [swea 1860번](solutions/2026-12-18/soobin.py) |  |  |
 
 ## 풀이 메모
 
