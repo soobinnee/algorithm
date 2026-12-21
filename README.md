@@ -50,7 +50,7 @@ solutions/
 | 2026-12-17 | [백준 14501번](solutions/2026-12-17/soobin.py) |  |  |
 | 2026-12-18 | [swea 1860번](solutions/2026-12-18/soobin.py) |  | [swea 1220번](solutions/2026-12-18/gaerumi.py) |
 | 2026-12-20 | [백준 1181번](solutions/2026-12-20/soobin.py) |  |  |
-| 2026-12-21 | [swea 1984번](solutions/2026-12-21/soobin.py) |  |  |
+| 2026-12-21 | [swea 1984번](solutions/2026-12-21/soobin.py) |[swea 1984번](solutions/2026-12-21/seunghyeok.py)  |  |
 
 ## 풀이 메모
 
